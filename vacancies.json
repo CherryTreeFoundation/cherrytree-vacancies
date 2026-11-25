@@ -1,258 +1,258 @@
 {
   "it_support": {
-    "count": 684,
-    "asOf": "17 November 2026"
+    "count": 698,
+    "asOf": "25 November 2026"
   },
   "it_tech": {
-    "count": 1874,
-    "asOf": "17 November 2026"
+    "count": 1878,
+    "asOf": "25 November 2026"
   },
   "web_dev": {
-    "count": 723,
-    "asOf": "17 November 2026"
+    "count": 722,
+    "asOf": "25 November 2026"
   },
   "qa_tester": {
-    "count": 34,
-    "asOf": "17 November 2026"
+    "count": 23,
+    "asOf": "25 November 2026"
   },
   "jr_data": {
-    "count": 2245,
-    "asOf": "17 November 2026"
+    "count": 2215,
+    "asOf": "25 November 2026"
   },
   "software_dev": {
-    "count": 1524,
-    "asOf": "17 November 2026"
+    "count": 1465,
+    "asOf": "25 November 2026"
   },
   "cyber": {
-    "count": 645,
-    "asOf": "17 November 2026"
+    "count": 639,
+    "asOf": "25 November 2026"
   },
   "cloud_eng": {
-    "count": 464,
-    "asOf": "17 November 2026"
+    "count": 420,
+    "asOf": "25 November 2026"
   },
   "recept": {
-    "count": 580,
-    "asOf": "17 November 2026"
+    "count": 611,
+    "asOf": "25 November 2026"
   },
   "cust_svc": {
-    "count": 3424,
-    "asOf": "17 November 2026"
+    "count": 3368,
+    "asOf": "25 November 2026"
   },
   "admin_a": {
-    "count": 6058,
-    "asOf": "17 November 2026"
+    "count": 5968,
+    "asOf": "25 November 2026"
   },
   "hr_asst": {
-    "count": 1032,
-    "asOf": "17 November 2026"
+    "count": 1046,
+    "asOf": "25 November 2026"
   },
   "off_coord": {
-    "count": 5193,
-    "asOf": "17 November 2026"
+    "count": 5243,
+    "asOf": "25 November 2026"
   },
   "hr_adv": {
-    "count": 1273,
-    "asOf": "17 November 2026"
+    "count": 1269,
+    "asOf": "25 November 2026"
   },
   "ops_off": {
-    "count": 8456,
-    "asOf": "17 November 2026"
+    "count": 8544,
+    "asOf": "25 November 2026"
   },
   "biz_dir": {
-    "count": 4514,
-    "asOf": "17 November 2026"
+    "count": 4608,
+    "asOf": "25 November 2026"
   },
   "care_train": {
-    "count": 3,
-    "asOf": "17 November 2026"
+    "count": 4,
+    "asOf": "25 November 2026"
   },
   "home_care": {
-    "count": 1589,
-    "asOf": "17 November 2026"
+    "count": 1400,
+    "asOf": "25 November 2026"
   },
   "care_supp": {
-    "count": 4069,
-    "asOf": "17 November 2026"
+    "count": 3710,
+    "asOf": "25 November 2026"
   },
   "health_a": {
-    "count": 2143,
-    "asOf": "17 November 2026"
+    "count": 2177,
+    "asOf": "25 November 2026"
   },
   "mh_supp": {
-    "count": 1380,
-    "asOf": "17 November 2026"
+    "count": 1104,
+    "asOf": "25 November 2026"
   },
   "snr_care": {
-    "count": 689,
-    "asOf": "17 November 2026"
+    "count": 579,
+    "asOf": "25 November 2026"
   },
   "dep_care": {
-    "count": 446,
-    "asOf": "17 November 2026"
+    "count": 440,
+    "asOf": "25 November 2026"
   },
   "care_dir": {
-    "count": 91,
-    "asOf": "17 November 2026"
+    "count": 93,
+    "asOf": "25 November 2026"
   },
   "class_sup": {
-    "count": 3911,
-    "asOf": "17 November 2026"
+    "count": 4083,
+    "asOf": "25 November 2026"
   },
   "teach_a": {
-    "count": 6580,
-    "asOf": "17 November 2026"
+    "count": 6696,
+    "asOf": "25 November 2026"
   },
   "learn_m": {
-    "count": 2585,
-    "asOf": "17 November 2026"
+    "count": 2643,
+    "asOf": "25 November 2026"
   },
   "youth_w": {
-    "count": 564,
-    "asOf": "17 November 2026"
+    "count": 611,
+    "asOf": "25 November 2026"
   },
   "tutor": {
-    "count": 14432,
-    "asOf": "17 November 2026"
+    "count": 14596,
+    "asOf": "25 November 2026"
   },
   "past_lead": {
-    "count": 127,
-    "asOf": "17 November 2026"
+    "count": 118,
+    "asOf": "25 November 2026"
   },
   "prog_lead": {
-    "count": 806,
-    "asOf": "17 November 2026"
+    "count": 796,
+    "asOf": "25 November 2026"
   },
   "head_teach": {
-    "count": 478,
-    "asOf": "17 November 2026"
+    "count": 458,
+    "asOf": "25 November 2026"
   },
   "con_train": {
     "count": 1,
-    "asOf": "17 November 2026"
+    "asOf": "25 November 2026"
   },
   "labourer": {
-    "count": 153,
-    "asOf": "17 November 2026"
+    "count": 169,
+    "asOf": "25 November 2026"
   },
   "banksman": {
-    "count": 5,
-    "asOf": "17 November 2026"
+    "count": 6,
+    "asOf": "25 November 2026"
   },
   "cscs_op": {
-    "count": 120,
-    "asOf": "17 November 2026"
+    "count": 126,
+    "asOf": "25 November 2026"
   },
   "site_adm": {
-    "count": 433,
-    "asOf": "17 November 2026"
+    "count": 412,
+    "asOf": "25 November 2026"
   },
   "asst_sm": {
-    "count": 1230,
-    "asOf": "17 November 2026"
+    "count": 1219,
+    "asOf": "25 November 2026"
   },
   "site_mgr": {
-    "count": 1643,
-    "asOf": "17 November 2026"
+    "count": 1703,
+    "asOf": "25 November 2026"
   },
   "proj_mgr": {
-    "count": 2260,
-    "asOf": "17 November 2026"
+    "count": 2308,
+    "asOf": "25 November 2026"
   },
   "wh_train": {
-    "count": 13,
-    "asOf": "17 November 2026"
+    "count": 10,
+    "asOf": "25 November 2026"
   },
   "wh_op": {
-    "count": 1483,
-    "asOf": "17 November 2026"
+    "count": 1505,
+    "asOf": "25 November 2026"
   },
   "picker": {
-    "count": 133,
-    "asOf": "17 November 2026"
+    "count": 149,
+    "asOf": "25 November 2026"
   },
   "delivery": {
-    "count": 7574,
-    "asOf": "17 November 2026"
+    "count": 7847,
+    "asOf": "25 November 2026"
   },
   "dispatch": {
-    "count": 513,
-    "asOf": "17 November 2026"
+    "count": 518,
+    "asOf": "25 November 2026"
   },
   "trans_plan": {
-    "count": 327,
-    "asOf": "17 November 2026"
+    "count": 338,
+    "asOf": "25 November 2026"
   },
   "wh_lead": {
-    "count": 496,
-    "asOf": "17 November 2026"
+    "count": 471,
+    "asOf": "25 November 2026"
   },
   "log_coord": {
-    "count": 1526,
-    "asOf": "17 November 2026"
+    "count": 1493,
+    "asOf": "25 November 2026"
   },
   "wh_mgr": {
-    "count": 972,
-    "asOf": "17 November 2026"
+    "count": 1030,
+    "asOf": "25 November 2026"
   },
   "appren_eng": {
-    "count": 380,
-    "asOf": "17 November 2026"
+    "count": 366,
+    "asOf": "25 November 2026"
   },
   "jr_tech": {
-    "count": 159,
-    "asOf": "17 November 2026"
+    "count": 165,
+    "asOf": "25 November 2026"
   },
   "grad_eng": {
-    "count": 566,
-    "asOf": "17 November 2026"
+    "count": 562,
+    "asOf": "25 November 2026"
   },
   "engineer": {
-    "count": 10103,
-    "asOf": "17 November 2026"
+    "count": 10056,
+    "asOf": "25 November 2026"
   },
   "snr_eng": {
-    "count": 2867,
-    "asOf": "17 November 2026"
+    "count": 2826,
+    "asOf": "25 November 2026"
   },
   "princ_eng": {
-    "count": 363,
-    "asOf": "17 November 2026"
+    "count": 354,
+    "asOf": "25 November 2026"
   },
   "chief_eng": {
-    "count": 99,
-    "asOf": "17 November 2026"
+    "count": 103,
+    "asOf": "25 November 2026"
   },
   "eng_dir": {
-    "count": 851,
-    "asOf": "17 November 2026"
+    "count": 859,
+    "asOf": "25 November 2026"
   },
   "sec_stew": {
-    "count": 212,
-    "asOf": "17 November 2026"
+    "count": 201,
+    "asOf": "25 November 2026"
   },
   "sec_off": {
     "count": 367,
-    "asOf": "17 November 2026"
+    "asOf": "25 November 2026"
   },
   "corp_sec": {
-    "count": 540,
-    "asOf": "17 November 2026"
+    "count": 512,
+    "asOf": "25 November 2026"
   },
   "sec_lead": {
-    "count": 750,
-    "asOf": "17 November 2026"
+    "count": 779,
+    "asOf": "25 November 2026"
   },
   "sec_ops": {
-    "count": 777,
-    "asOf": "17 November 2026"
+    "count": 787,
+    "asOf": "25 November 2026"
   },
   "head_sec": {
-    "count": 350,
-    "asOf": "17 November 2026"
+    "count": 326,
+    "asOf": "25 November 2026"
   },
   "sec_consult": {
-    "count": 770,
-    "asOf": "17 November 2026"
+    "count": 763,
+    "asOf": "25 November 2026"
   }
 }
